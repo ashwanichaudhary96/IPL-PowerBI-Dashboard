@@ -33,3 +33,7 @@ To analyze IPL match data and generate meaningful insights about team performanc
 ## Author
 
 Ashwani Kumar
+
+## Dashboard Preview
+
+![IPL Dashboard](IPL-Dashboard.png)
